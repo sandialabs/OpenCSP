@@ -1,2 +1,11 @@
 [tool.black]
 line-length = 120
+
+[tool.pytest.ini_options]
+norecursedirs = [
+    ".*",
+    "build",
+    "dist",
+    "*.egg",
+    "independent/ffiam"
+]
